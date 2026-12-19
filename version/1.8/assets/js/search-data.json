@@ -456,7 +456,7 @@
   },"65": {
     "doc": "1.8 Highlights ★",
     "title": "1.8.0",
-    "content": ". | access: save button stays visible in long lists | saml: groups sent as full DN match on the CN part | users: with SAML login, a click on a user opens the grants page | catalogs: caseworker can open the info page | catalogs: access page opens without owner or archive, existing access can be removed | users: archiver can edit users without role | users: edit no longer preselects caseworker for users without role | users: role shown in one column, only users you can edit have links | users: removed delete icon, users are deleted from the terminal | ui: fields with errors stay in place and are marked red | ui: menu is always shown, tabs wrap in narrow windows | . ",
+    "content": ". | access: save button stays visible in long lists | saml: groups sent as full DN match on the CN part | catalogs: caseworker can open the info page | catalogs: access page opens without owner or archive, existing access can be removed | users: archiver can edit users without role | users: edit no longer preselects caseworker for users without role | users: role shown in one column, only users you can edit have links | users: removed delete icon, users are deleted from the terminal | ui: fields with errors stay in place and are marked red | ui: menu is always shown, tabs wrap in narrow windows | . ",
     "url": "/version/1.8/archive/1.8-highlights/#180",
     
     "relUrl": "/archive/1.8-highlights/#180"
