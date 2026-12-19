@@ -32,9 +32,12 @@ It's still possible to force LOCAL_LOGIN=true, but it is discouraged.
 | `IDP_CERT` | The IdP's public signing certificate in PEM format |
 | `ASSERTION_CONSUMER_SERVICE_URL` | KDRS Search & View URL /saml/consume. Tell your IdP to redirect back to this address |
 | `SP_ENTITY_ID` | KDRS Search & View URL |
-| `ADMIN_GROUP` | regexp for admin group name - full access 
-| `ARCHIVER_GROUP` | regexp for archiver group name - full access with some exceptions
-| `CASEWORKER_GROUP` | regexp for caseworker group name - no access, unless specifically assigned in app
+| `ADMIN_GROUP` | Exact name of the admin group - full access
+| `ARCHIVER_GROUP` | Exact name of the archiver group - full access with some exceptions
+| `MANAGER_GROUP` | Exact name of the archive manager group - access to all archives where own organization is owner or archive, and gives caseworkers access
+| `CASEWORKER_GROUP` | Exact name of the caseworker group - no access, unless specifically assigned in app
+
+All four are required. Group names match regardless of case, and a group sent as a full DN matches on its CN part.
 
 ### Example
 
@@ -48,6 +51,7 @@ ASSERTION_CONSUMER_SERVICE_URL=https://sv.example.no/saml/consume
 SP_ENTITY_ID=https://sv.example.no
 ADMIN_GROUP=innsyn-admin
 ARCHIVER_GROUP=innsyn-arkivar
+MANAGER_GROUP=innsyn-arkivleder
 CASEWORKER_GROUP=innsyn-saksbehandler
 {% endhighlight %}
 
