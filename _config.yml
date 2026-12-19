@@ -58,6 +58,8 @@ exclude:
    - Rakefile
    - README.md
    - CLAUDE.md
+   - AI.md
+   - AI-gerica.md
    - CODE_OF_CONDUCT.md
    - docker-compose.yml
    - Dockerfile
