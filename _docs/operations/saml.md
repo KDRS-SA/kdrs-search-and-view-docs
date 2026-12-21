@@ -74,12 +74,30 @@ The IdP must release the following attributes:
 
 | Attribute | Description |
 |---|---|
-| `mail` | Email address |
-| `givenName` | First name |
-| `sn` | Last name |
+| `mail` | Email address, login is refused if missing or invalid |
+| `givenName` | First name, login is refused if missing |
+| `sn` | Last name, login is refused if missing |
 | `company` | Organization name |
 | `mobile` | Phone number |
 | `memberOf` | Group memberships — used for role assignment |
+
+## Keycloak synchronization
+Optional. Creates and updates users and organizations from Keycloak before they log in. Runs when user pages open, and only when something has changed in Keycloak.
+
+| Variable | Description |
+|---|---|
+| `KEYCLOAK_SYNC` | Set to true to enable |
+| `KEYCLOAK_URL` | Keycloak server URL |
+| `KEYCLOAK_REALM` | Keycloak realm |
+| `KEYCLOAK_CLIENT_ID` | Client with service account, read access to users, groups, clients, organizations and events |
+| `KEYCLOAK_CLIENT_SECRET` | Secret for the client |
+
+| Attribute | Description |
+|---|---|
+| `keycloakId` | Finds the user even if the email changes |
+| `organization` | Organization name, used before `company`. `_` becomes space |
+
+In Keycloak, turn on Save events and Save admin events. Without them, every user page runs a full synchronization.
 
 ## Apply Configuration
 
