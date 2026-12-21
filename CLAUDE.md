@@ -20,7 +20,6 @@ Max two levels. `###` renders too small.
 ## Highlights pages (`_docs/archive/<version>-highlights.md`)
 
 - Every item in that version's `assets/release/release_<version>.html` must be represented
-- Link the full release notes once, at the top
 - Images: `![](../../assets/images/<version>-highlights/name.png)`
 - Screenshots stay in the Norwegian UI even though the prose is English
 - Check every image reference resolves before finishing
